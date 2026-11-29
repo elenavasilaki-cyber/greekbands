@@ -65,3 +65,4 @@
 - 2026-11-27: checked 158, new bands 0, removed 0, added links 87
 - 2026-11-27: Venue scan: 1 new venues (Fortezza Hill Stage (Rethymno)), 9 updated, 0 closed, new cities: Rethymno
 - 2026-11-27: Discogs sync read 31 records (24 name Greece), added 39 links and 17 cities
+- 2026-11-29: checked 143, new bands 0, removed 0, added links 108
