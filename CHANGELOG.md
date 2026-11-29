@@ -67,3 +67,4 @@
 - 2026-11-27: Discogs sync read 31 records (24 name Greece), added 39 links and 17 cities
 - 2026-11-29: checked 143, new bands 0, removed 0, added links 108
 - 2026-11-29: Venue scan: 2 new venues (Mylos (Thessaloniki); Soul SKG (Thessaloniki)), 6 updated, 0 closed
+- 2026-11-29: Discogs sync read 28 records (19 name Greece), added 42 links and 13 cities
