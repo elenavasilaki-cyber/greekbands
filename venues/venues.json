@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -104,13 +104,13 @@
    "address": "Solomou 13–15, Exarchia",
    "type": "club",
    "note": "Long-running Exarchia rock club: hard rock, metal, punk and hardcore, from local bills to international tours.",
-   "url": "",
-   "phone": "",
+   "url": "https://www.anclub.gr/",
+   "phone": "+30 210 3305 056",
    "email": "",
    "source": "Bandsintown; Songkick",
-   "source_url": "",
+   "source_url": "https://www.thisisathens.org/nightlife/an-club",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "status": "open"
   },
   {
@@ -152,13 +152,13 @@
    "address": "Iakchou 17, Gazi",
    "type": "club",
    "note": "Mid-size club with a strong black, doom and extreme metal calendar.",
-   "url": "",
-   "phone": "",
+   "url": "https://www.instagram.com/templeathens/",
+   "phone": "+30 697 941 7274",
    "email": "",
    "source": "Concerts-Metal; Songkick",
-   "source_url": "",
+   "source_url": "https://www.thisisathens.org/nightlife/temple",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "status": "open"
   },
   {
@@ -229,16 +229,16 @@
    "id": "death-disco-athens",
    "name": "Death Disco",
    "city": "Athens",
-   "address": "Psyrri",
+   "address": "Ogigou 16, Psyrri, 105 54",
    "type": "club",
    "note": "Small club for rock, garage and alternative bills.",
-   "url": "",
-   "phone": "",
+   "url": "https://www.facebook.com/deathdiscoathens/",
+   "phone": "+30 695 163 2086",
    "email": "",
    "source": "Songkick",
-   "source_url": "",
+   "source_url": "https://www.thisisathens.org/arts-entertainment/death-disco",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "status": "open"
   },
   {
@@ -430,7 +430,7 @@
    "source": "Bandsintown",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "status": "open"
   },
   {
@@ -494,7 +494,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "status": "open"
   },
   {
@@ -510,7 +510,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "status": "open"
   },
   {
@@ -606,7 +606,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "status": "open"
   },
   {
@@ -661,16 +661,16 @@
    "id": "epta-technon-topos-corfu",
    "name": "Epta Technon Topos",
    "city": "Corfu",
-   "address": "Corfu Town",
+   "address": "Viros, Corfu",
    "type": "club",
    "note": "Corfu stop for touring Greek rock bands.",
    "url": "",
-   "phone": "",
+   "phone": "+30 697 406 4575",
    "email": "",
    "source": "Rock Overdose tour dates",
-   "source_url": "",
+   "source_url": "https://mykerkyra.com/en/event/hainedes-live/",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "status": "open"
   },
   {
@@ -693,16 +693,16 @@
    "id": "brooklyn-stage-kalamata",
    "name": "Brooklyn Stage",
    "city": "Kalamata",
-   "address": "Kalamata",
+   "address": "Ithomis 5, Palia Poli, 241 00",
    "type": "club",
    "note": "Kalamata's stop for touring heavy rock bands.",
    "url": "",
    "phone": "",
    "email": "",
    "source": "Rock Overdose tour dates",
-   "source_url": "",
+   "source_url": "https://events.musicofourdesire.com/venue/brooklyn-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-11-27",
+   "checked": "2026-11-30",
    "status": "open"
   },
   {
@@ -782,7 +782,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "status": "open"
   },
   {
@@ -831,6 +831,22 @@
    "source_url": "https://tickets.songkick.com/venues/4606947-soul",
    "added": "2026-11-29",
    "checked": "2026-11-29",
+   "status": "open"
+  },
+  {
+   "id": "ilion-plus-athens",
+   "name": "ILION plus",
+   "city": "Athens",
+   "address": "Patision & Kodrigktonos 17, 104 34",
+   "type": "club",
+   "note": "Live music venue near Patision that hosts touring and local acts, including hard rock and NWOBHM shows.",
+   "url": "http://ilionplus.gr/",
+   "phone": "",
+   "email": "",
+   "source": "Mood Events (musicofourdesire.com)",
+   "source_url": "https://events.musicofourdesire.com/event/eaqa-praying-mantis-time-tells-no-lies-tour-2026-live-athens-greece",
+   "added": "2026-11-30",
+   "checked": "2026-11-30",
    "status": "open"
   }
  ]
