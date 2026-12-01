@@ -70,3 +70,4 @@
 - 2026-11-29: Discogs sync read 28 records (19 name Greece), added 42 links and 13 cities
 - 2026-11-30: checked 119, new bands 0, removed 0, added links 37
 - 2026-11-30: Venue scan: 1 new venues (ILION plus (Athens)), 5 updated, 0 closed
+- 2026-12-01: checked 85, new bands 0, removed 0, added links 51
