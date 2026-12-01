@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -174,7 +174,7 @@
    "source": "Shazam; Bandsintown",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -430,7 +430,7 @@
    "source": "Bandsintown",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -446,7 +446,7 @@
    "source": "Songkick",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -494,7 +494,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -510,7 +510,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -526,23 +526,23 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
    "id": "circus-hub-larissa",
    "name": "Circus Hub",
    "city": "Larissa",
-   "address": "Larissa",
+   "address": "Erithrou Stavrou 4",
    "type": "club",
    "note": "Club stop on Greek heavy rock and stoner tours.",
    "url": "",
    "phone": "",
    "email": "",
    "source": "Rock Overdose tour dates",
-   "source_url": "",
+   "source_url": "https://events.musicofourdesire.com/event/26hn-nightfall-live-larissa-greece",
    "added": "2026-11-26",
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -558,7 +558,7 @@
    "source": "rocking.gr",
    "source_url": "https://www.jambase.com/venue/skyland-live-music-venue",
    "added": "2026-11-26",
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -597,16 +597,16 @@
    "id": "blues-bar-karditsa",
    "name": "Blues Bar",
    "city": "Karditsa",
-   "address": "Karditsa",
+   "address": "D. Tertipi 19, 431 00",
    "type": "club",
    "note": "Bar stage on Greek heavy rock tour routes.",
    "url": "",
    "phone": "",
    "email": "",
    "source": "Rock Overdose tour dates",
-   "source_url": "",
+   "source_url": "https://events.musicofourdesire.com/event/7qm3-vapors-of-morphine-live-trikala-greece",
    "added": "2026-11-26",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -654,7 +654,7 @@
    "source": "rocking.gr",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -686,7 +686,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -782,7 +782,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -814,7 +814,7 @@
    "source": "Songkick",
    "source_url": "https://labs.songkick.com/venues/44769-mylos",
    "added": "2026-11-29",
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -830,7 +830,7 @@
    "source": "Songkick; metalwar.gr",
    "source_url": "https://tickets.songkick.com/venues/4606947-soul",
    "added": "2026-11-29",
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "status": "open"
   },
   {
@@ -847,6 +847,22 @@
    "source_url": "https://events.musicofourdesire.com/event/eaqa-praying-mantis-time-tells-no-lies-tour-2026-live-athens-greece",
    "added": "2026-11-30",
    "checked": "2026-11-30",
+   "status": "open"
+  },
+  {
+   "id": "kalamata-municipal-railway-park-kalamata",
+   "name": "Kalamata Municipal Railway Park",
+   "city": "Kalamata",
+   "address": "Praxitelous 2, 241 00",
+   "type": "openair",
+   "note": "Open-air municipal park stage that hosts summer stoner and heavy rock shows such as 1000mods.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Mood Events (musicofourdesire.com)",
+   "source_url": "https://events.musicofourdesire.com/event/zj6o-1000mods-salos-insomnia-concert-kalamata-greece",
+   "added": "2026-12-01",
+   "checked": "2026-12-01",
    "status": "open"
   }
  ]
