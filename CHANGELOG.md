@@ -72,3 +72,4 @@
 - 2026-11-30: Venue scan: 1 new venues (ILION plus (Athens)), 5 updated, 0 closed
 - 2026-12-01: checked 85, new bands 0, removed 0, added links 51
 - 2026-12-01: Venue scan: 1 new venues (Kalamata Municipal Railway Park (Kalamata)), 2 updated, 0 closed
+- 2026-12-02: checked 100, new bands 0, removed 0, added links 41
