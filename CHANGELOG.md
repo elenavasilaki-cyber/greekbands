@@ -75,3 +75,4 @@
 - 2026-12-02: checked 100, new bands 0, removed 0, added links 41
 - 2026-12-02: Venue scan: 1 new venues (Telekom Center Athens (Athens)), 4 updated, 1 closed
 - 2026-12-03: checked 105, new bands 0, removed 0, added links 70
+- 2026-12-03: Venue scan: 6 new venues (Brickwall Pub (Kavala); Katinara (Kavala); Aigli (Serres); The Blind Pig (Lamia); Metal Union (Agrinio); Roots (Corinth)), 0 updated, 0 closed, new cities: Kavala, Serres, Lamia, Agrinio, Corinth

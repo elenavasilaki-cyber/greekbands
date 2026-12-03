@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -78,6 +78,36 @@
    "lng": 24.4737,
    "lbl": "b",
    "region": "Crete"
+  },
+  "Kavala": {
+   "lat": 40.9397,
+   "lng": 24.4069,
+   "lbl": "r",
+   "region": "Macedonia"
+  },
+  "Serres": {
+   "lat": 41.0856,
+   "lng": 23.5484,
+   "lbl": "a",
+   "region": "Macedonia"
+  },
+  "Lamia": {
+   "lat": 38.899,
+   "lng": 22.434,
+   "lbl": "r",
+   "region": "Central Greece"
+  },
+  "Agrinio": {
+   "lat": 38.6214,
+   "lng": 21.4078,
+   "lbl": "l",
+   "region": "Peloponnese & West"
+  },
+  "Corinth": {
+   "lat": 37.9405,
+   "lng": 22.931,
+   "lbl": "r",
+   "region": "Peloponnese & West"
   }
  },
  "venues": [
@@ -447,7 +477,7 @@
    "source": "Songkick",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-01",
+   "checked": "2026-12-03",
    "status": "open"
   },
   {
@@ -559,7 +589,7 @@
    "source": "rocking.gr",
    "source_url": "https://www.jambase.com/venue/skyland-live-music-venue",
    "added": "2026-11-26",
-   "checked": "2026-12-01",
+   "checked": "2026-12-03",
    "status": "open"
   },
   {
@@ -687,7 +717,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-01",
+   "checked": "2026-12-03",
    "status": "open"
   },
   {
@@ -703,7 +733,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/venue/brooklyn-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "status": "open"
   },
   {
@@ -815,7 +845,7 @@
    "source": "Songkick",
    "source_url": "https://labs.songkick.com/venues/44769-mylos",
    "added": "2026-11-29",
-   "checked": "2026-12-01",
+   "checked": "2026-12-03",
    "status": "open"
   },
   {
@@ -880,6 +910,102 @@
    "source_url": "https://songkick.com/venues/480621-telekom-center",
    "added": "2026-12-02",
    "checked": "2026-12-02",
+   "status": "open"
+  },
+  {
+   "id": "brickwall-pub-kavala",
+   "name": "Brickwall Pub",
+   "city": "Kavala",
+   "address": "Kavala",
+   "type": "club",
+   "note": "Pub stage on the Greek club-tour circuit, hosting stoner, rock and metal bands such as Nightstalker, The Steams and Khirki.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "rockoverdose.gr agenda",
+   "source_url": "https://rockoverdose.gr/march-2026-agenda/",
+   "added": "2026-12-03",
+   "checked": "2026-12-03",
+   "status": "open"
+  },
+  {
+   "id": "katinara-kavala",
+   "name": "Katinara",
+   "city": "Kavala",
+   "address": "Kavala",
+   "type": "club",
+   "note": "Hosted the Decibel Rebel Festival IV heavy metal night with Terrohammer, Sacral Rage and Dark Nightmare.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "rockoverdose.gr agenda",
+   "source_url": "https://rockoverdose.gr/march-2026-agenda/",
+   "added": "2026-12-03",
+   "checked": "2026-12-03",
+   "status": "open"
+  },
+  {
+   "id": "aigli-serres",
+   "name": "Aigli",
+   "city": "Serres",
+   "address": "Chatziiakovou 8",
+   "type": "club",
+   "note": "Serres live stage that hosts touring rock bands such as Deaf Radio, Dirty Sound Magnet and Mora sti Fotia.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Songkick",
+   "source_url": "https://songkick.com/venues/3272224-aigli",
+   "added": "2026-12-03",
+   "checked": "2026-12-03",
+   "status": "open"
+  },
+  {
+   "id": "the-blind-pig-lamia",
+   "name": "The Blind Pig",
+   "city": "Lamia",
+   "address": "Lamia",
+   "type": "club",
+   "note": "Bar stage in Lamia on the regional rock circuit, with Nightstalker, Mora sti Fotia and Anorimoi.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "rockoverdose.gr agenda",
+   "source_url": "https://rockoverdose.gr/february2026-agenda/",
+   "added": "2026-12-03",
+   "checked": "2026-12-03",
+   "status": "open"
+  },
+  {
+   "id": "metal-union-agrinio",
+   "name": "Metal Union",
+   "city": "Agrinio",
+   "address": "Agrinio",
+   "type": "club",
+   "note": "Hard rock and heavy metal club that hosts Greek metal bills and organises the annual Metal Union Festival.",
+   "url": "https://metalunionfestival.gr/",
+   "phone": "",
+   "email": "",
+   "source": "rockoverdose.gr agenda",
+   "source_url": "https://rockoverdose.gr/february2026-agenda/",
+   "added": "2026-12-03",
+   "checked": "2026-12-03",
+   "status": "open"
+  },
+  {
+   "id": "roots-corinth",
+   "name": "Roots",
+   "city": "Corinth",
+   "address": "Corinth",
+   "type": "club",
+   "note": "Corinth stop on Nightstalker's 2026 Greek club tour.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Nightstalker tour dates",
+   "source_url": "https://nightstalkerband.com/tour-dates/",
+   "added": "2026-12-03",
+   "checked": "2026-12-03",
    "status": "open"
   }
  ]
