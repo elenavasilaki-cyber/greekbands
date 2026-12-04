@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -349,7 +349,7 @@
    "source": "Songkick",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-04",
    "status": "open"
   },
   {
@@ -509,7 +509,7 @@
    "source": "Songkick",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-12-04",
    "status": "open"
   },
   {
@@ -557,7 +557,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-01",
+   "checked": "2026-12-04",
    "status": "open"
   },
   {
@@ -589,7 +589,7 @@
    "source": "rocking.gr",
    "source_url": "https://www.jambase.com/venue/skyland-live-music-venue",
    "added": "2026-11-26",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "status": "open"
   },
   {
@@ -717,7 +717,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "status": "open"
   },
   {
@@ -845,7 +845,7 @@
    "source": "Songkick",
    "source_url": "https://labs.songkick.com/venues/44769-mylos",
    "added": "2026-11-29",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "status": "open"
   },
   {
@@ -909,7 +909,7 @@
    "source": "Songkick venue page",
    "source_url": "https://songkick.com/venues/480621-telekom-center",
    "added": "2026-12-02",
-   "checked": "2026-12-02",
+   "checked": "2026-12-04",
    "status": "open"
   },
   {
@@ -925,7 +925,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "status": "open"
   },
   {
@@ -1006,6 +1006,86 @@
    "source_url": "https://nightstalkerband.com/tour-dates/",
    "added": "2026-12-03",
    "checked": "2026-12-03",
+   "status": "open"
+  },
+  {
+   "id": "nossi-be-volos",
+   "name": "Nossi Be",
+   "city": "Volos",
+   "address": "Volos",
+   "type": "club",
+   "note": "Club that books touring hard rock acts, including Nazareth in December 2026.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "rocking.gr agenda; Metal City December 2026 programme",
+   "source_url": "https://www.metalcity.gr/2026/11/2026.html",
+   "added": "2026-12-04",
+   "checked": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "id": "harley-davidson-club-hellas-athens",
+   "name": "Harley Davidson Club Hellas",
+   "city": "Athens",
+   "address": "Peristeri",
+   "type": "club",
+   "note": "Biker clubhouse that hosts the No Remorse Festival of Greek heavy metal and hard rock bands.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Metal City December 2026 programme",
+   "source_url": "https://www.metalcity.gr/2026/11/2026.html",
+   "added": "2026-12-04",
+   "checked": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "id": "bad-tooth-athens",
+   "name": "Bad Tooth",
+   "city": "Athens",
+   "address": "Kakourgodikiou 6, Psyrri, 105 54",
+   "type": "club",
+   "note": "Punk rock bar that hosts small punk gigs and punk nights, with Sincere Engineer announced for February 2027.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "rocking.gr agenda",
+   "source_url": "https://www.rocking.gr/agenda",
+   "added": "2026-12-04",
+   "checked": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "id": "rox-music-hall-athens",
+   "name": "Rox Music Hall",
+   "city": "Athens",
+   "address": "Athens",
+   "type": "club",
+   "note": "Music hall that co-hosted the Heavy Psych Sounds Fest Athens 2026 with stoner and psych rock bands.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Myth of Rock",
+   "source_url": "https://mythofrock.gr/heavy-psych-sounds-fest-athens-day-1-arch-club-rox-music-hall-athens-greece-03-04-2026/",
+   "added": "2026-12-04",
+   "checked": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "id": "nea-makri-cultural-park-athens",
+   "name": "Nea Makri Cultural Park (New Long Fest)",
+   "city": "Athens",
+   "address": "Cultural Park, Nea Makri, East Attica",
+   "type": "openair",
+   "note": "Open-air park that hosts the annual New Long Fest of Greek punk, hardcore and metalcore bands.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Myth of Rock; EfSyn",
+   "source_url": "https://mythofrock.gr/new-long-fest-2026-day-1-nea-makri-greece-20-06-2026/",
+   "added": "2026-12-04",
+   "checked": "2026-12-04",
    "status": "open"
   }
  ]
