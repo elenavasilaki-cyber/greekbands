@@ -79,3 +79,4 @@
 - 2026-12-04: checked 75, new bands 0, removed 0, added links 22
 - 2026-12-04: Venue scan: 5 new venues (Nossi Be (Volos); Harley Davidson Club Hellas (Athens); Bad Tooth (Athens); Rox Music Hall (Athens); Nea Makri Cultural Park (New Long Fest) (Athens)), 0 updated, 0 closed
 - 2026-12-06: checked 78, new bands 0, removed 0, added links 27
+- 2026-12-06: Venue scan: 2 new venues (Rover Bar (Thessaloniki); Resalto (Stavros)), 2 updated, 0 closed, new cities: Stavros
