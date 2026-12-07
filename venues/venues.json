@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -114,6 +114,18 @@
    "lng": 23.6992,
    "lbl": "r",
    "region": "Macedonia"
+  },
+  "Katerini": {
+   "lat": 40.2719,
+   "lng": 22.5025,
+   "lbl": "l",
+   "region": "Macedonia"
+  },
+  "Tripoli": {
+   "lat": 37.5089,
+   "lng": 22.3794,
+   "lbl": "r",
+   "region": "Peloponnese & West"
   }
  },
  "venues": [
@@ -483,7 +495,7 @@
    "source": "Songkick",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -547,7 +559,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -563,7 +575,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-04",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -574,12 +586,12 @@
    "type": "club",
    "note": "Club stop on Greek heavy rock and stoner tours.",
    "url": "",
-   "phone": "",
+   "phone": "+30 694 650 4933",
    "email": "",
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/26hn-nightfall-live-larissa-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-01",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -643,7 +655,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/7qm3-vapors-of-morphine-live-trikala-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-01",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -691,7 +703,7 @@
    "source": "rocking.gr",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -819,7 +831,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -861,13 +873,13 @@
    "address": "28is Oktovriou 104",
    "type": "openair",
    "note": "Outdoor venue that hosts Mammothfest (Carcass, Nightstalker, Naxatras, Discharge) and touring metal shows such as Aephanemer.",
-   "url": "",
+   "url": "https://www.instagram.com/soulskg",
    "phone": "",
    "email": "",
    "source": "Songkick; metalwar.gr",
    "source_url": "https://tickets.songkick.com/venues/4606947-soul",
    "added": "2026-11-29",
-   "checked": "2026-12-01",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -986,7 +998,7 @@
    "id": "metal-union-agrinio",
    "name": "Metal Union",
    "city": "Agrinio",
-   "address": "Agrinio",
+   "address": "Ethnikis Antistaseos 62 (ex-Club Dewars)",
    "type": "club",
    "note": "Hard rock and heavy metal club that hosts Greek metal bills and organises the annual Metal Union Festival.",
    "url": "https://metalunionfestival.gr/",
@@ -995,7 +1007,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/february2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -1011,7 +1023,7 @@
    "source": "Nightstalker tour dates",
    "source_url": "https://nightstalkerband.com/tour-dates/",
    "added": "2026-12-03",
-   "checked": "2026-12-03",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -1027,7 +1039,7 @@
    "source": "rocking.gr agenda; Metal City December 2026 programme",
    "source_url": "https://www.metalcity.gr/2026/11/2026.html",
    "added": "2026-12-04",
-   "checked": "2026-12-04",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -1054,12 +1066,12 @@
    "type": "club",
    "note": "Punk rock bar that hosts small punk gigs and punk nights, with Sincere Engineer announced for February 2027.",
    "url": "",
-   "phone": "",
+   "phone": "+30 213 090 7715",
    "email": "",
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda",
    "added": "2026-12-04",
-   "checked": "2026-12-04",
+   "checked": "2026-12-07",
    "status": "open"
   },
   {
@@ -1124,6 +1136,38 @@
    "source_url": "https://rockoverdose.gr/i-giorti-gia-ton-pavlo-sidiropoulo-greek-december-tour/",
    "added": "2026-12-06",
    "checked": "2026-12-06",
+   "status": "open"
+  },
+  {
+   "id": "kapnikos-stathmos-katerinis-katerini",
+   "name": "Kapnikos Stathmos Katerinis",
+   "city": "Katerini",
+   "address": "Katerini",
+   "type": "hall",
+   "note": "Former tobacco warehouse turned cultural venue; hosted a rock and blues night with local bands in August 2026.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "olympiobima.gr",
+   "source_url": "https://olympiobima.gr/megali-rok-synavlia-ston-kapniko-stathmo-katerinis/",
+   "added": "2026-12-07",
+   "checked": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "id": "pneumatiko-kentro-park-tripoli",
+   "name": "Pneumatiko Kentro Park (TRIPolis Rock Festival)",
+   "city": "Tripoli",
+   "address": "Pneumatiko Kentro park, Tripoli",
+   "type": "openair",
+   "note": "Park of the municipal cultural centre that hosts the free three-day TRIPolis Rock Festival with rock, grunge, hardcore and epic heavy metal bands.",
+   "url": "https://www.tripolis.gr/enimerosi/ekdiloseis/11th-tripolis-rock-festival",
+   "phone": "",
+   "email": "",
+   "source": "tripolis.gr (Municipality of Tripoli)",
+   "source_url": "https://www.tripolis.gr/enimerosi/ekdiloseis/11th-tripolis-rock-festival",
+   "added": "2026-12-07",
+   "checked": "2026-12-07",
    "status": "open"
   }
  ]

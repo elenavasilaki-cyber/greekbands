@@ -81,3 +81,4 @@
 - 2026-12-06: checked 78, new bands 0, removed 0, added links 27
 - 2026-12-06: Venue scan: 2 new venues (Rover Bar (Thessaloniki); Resalto (Stavros)), 2 updated, 0 closed, new cities: Stavros
 - 2026-12-07: checked 75, new bands 0, removed 0, added links 15
+- 2026-12-07: Venue scan: 2 new venues (Kapnikos Stathmos Katerinis (Katerini); Pneumatiko Kentro Park (TRIPolis Rock Festival) (Tripoli)), 4 updated, 0 closed, new cities: Katerini, Tripoli
