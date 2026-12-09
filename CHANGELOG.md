@@ -84,3 +84,4 @@
 - 2026-12-07: Venue scan: 2 new venues (Kapnikos Stathmos Katerinis (Katerini); Pneumatiko Kentro Park (TRIPolis Rock Festival) (Tripoli)), 4 updated, 0 closed, new cities: Katerini, Tripoli
 - 2026-12-08: checked 84, new bands 0, removed 0, added links 49
 - 2026-12-09: checked 75, new bands 0, removed 0, added links 42
+- 2026-12-09: Venue scan: 0 new venues, 5 updated, 0 closed

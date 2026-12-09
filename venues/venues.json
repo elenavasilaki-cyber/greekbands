@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -133,7 +133,7 @@
    "id": "kyttaro-live-athens",
    "name": "Kyttaro Live",
    "city": "Athens",
-   "address": "Ipirou 48, Victoria",
+   "address": "Ipirou 48 & Acharnon, Patisia, 104 39",
    "type": "club",
    "note": "Historic club running since the 1970s; regular home for Greek rock, punk and metal plus touring extreme metal.",
    "url": "https://www.instagram.com/kyttarolive/",
@@ -142,14 +142,14 @@
    "source": "Bandsintown; Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/kyttaro",
    "added": "2026-11-26",
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
    "id": "an-club-athens",
    "name": "AN Club",
    "city": "Athens",
-   "address": "Solomou 13–15, Exarchia",
+   "address": "Solomou 13–15, Exarchia, 106 83",
    "type": "club",
    "note": "Long-running Exarchia rock club: hard rock, metal, punk and hardcore, from local bills to international tours.",
    "url": "https://www.anclub.gr/",
@@ -158,14 +158,14 @@
    "source": "Bandsintown; Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/an-club",
    "added": "2026-11-26",
-   "checked": "2026-11-30",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
    "id": "gagarin-205-athens",
    "name": "Gagarin 205",
    "city": "Athens",
-   "address": "Liosion 205, Attiki",
+   "address": "Liosion 205, Patisia, 104 45",
    "type": "club",
    "note": "One of the city's biggest club stages for touring metal and rock acts.",
    "url": "http://www.gagarin205.gr/",
@@ -174,14 +174,14 @@
    "source": "Bandsintown; Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/gagarin",
    "added": "2026-11-26",
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
    "id": "fuzz-club-athens",
    "name": "Fuzz Club",
    "city": "Athens",
-   "address": "Pireos 209, Tavros",
+   "address": "Pireos 209 & Patriarchou Ioakim 1, Tavros, 177 78",
    "type": "club",
    "note": "Major stop for international rock, metal and alternative tours.",
    "url": "",
@@ -190,14 +190,14 @@
    "source": "Bandsintown; Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/fuzz-live-music-club",
    "added": "2026-11-26",
-   "checked": "2026-12-06",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
    "id": "temple-athens-athens",
    "name": "Temple Athens",
    "city": "Athens",
-   "address": "Iakchou 17, Gazi",
+   "address": "Iakchou 17, Gazi, 118 54",
    "type": "club",
    "note": "Mid-size club with a strong black, doom and extreme metal calendar.",
    "url": "https://www.instagram.com/templeathens/",
@@ -206,7 +206,7 @@
    "source": "Concerts-Metal; Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/temple",
    "added": "2026-11-26",
-   "checked": "2026-12-06",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
@@ -607,7 +607,7 @@
    "source": "rocking.gr",
    "source_url": "https://www.jambase.com/venue/skyland-live-music-venue",
    "added": "2026-11-26",
-   "checked": "2026-12-06",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
@@ -735,7 +735,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-06",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
@@ -815,7 +815,7 @@
    "source": "Festival pages",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
@@ -831,7 +831,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
@@ -863,7 +863,7 @@
    "source": "Songkick",
    "source_url": "https://labs.songkick.com/venues/44769-mylos",
    "added": "2026-11-29",
-   "checked": "2026-12-04",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
@@ -927,7 +927,7 @@
    "source": "Songkick venue page",
    "source_url": "https://songkick.com/venues/480621-telekom-center",
    "added": "2026-12-02",
-   "checked": "2026-12-06",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
@@ -943,7 +943,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-06",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
@@ -991,7 +991,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/february2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-06",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
@@ -1087,7 +1087,7 @@
    "source": "Myth of Rock",
    "source_url": "https://mythofrock.gr/heavy-psych-sounds-fest-athens-day-1-arch-club-rox-music-hall-athens-greece-03-04-2026/",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
@@ -1151,7 +1151,7 @@
    "source": "olympiobima.gr",
    "source_url": "https://olympiobima.gr/megali-rok-synavlia-ston-kapniko-stathmo-katerinis/",
    "added": "2026-12-07",
-   "checked": "2026-12-07",
+   "checked": "2026-12-09",
    "status": "open"
   },
   {
