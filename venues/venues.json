@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -390,16 +390,16 @@
    "id": "terravibe-park-athens",
    "name": "TerraVibe Park",
    "city": "Athens",
-   "address": "Malakasa, Attica",
+   "address": "37th km Athens–Lamia National Road, Malakasa, Attica",
    "type": "openair",
    "note": "Permanent home of the Rockwave Festival.",
    "url": "",
    "phone": "",
    "email": "",
    "source": "Festival pages",
-   "source_url": "",
+   "source_url": "https://dolphin-hellas.gr/terravibe-thematic-park",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-12-10",
    "status": "open"
   },
   {
@@ -543,7 +543,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-06",
+   "checked": "2026-12-10",
    "status": "open"
   },
   {
@@ -831,7 +831,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "status": "open"
   },
   {
@@ -943,7 +943,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "status": "open"
   },
   {
@@ -959,7 +959,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-06",
+   "checked": "2026-12-10",
    "status": "open"
   },
   {
@@ -991,7 +991,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/february2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "status": "open"
   },
   {
@@ -1023,7 +1023,7 @@
    "source": "Nightstalker tour dates",
    "source_url": "https://nightstalkerband.com/tour-dates/",
    "added": "2026-12-03",
-   "checked": "2026-12-07",
+   "checked": "2026-12-10",
    "status": "open"
   },
   {
@@ -1039,7 +1039,7 @@
    "source": "rocking.gr agenda; Metal City December 2026 programme",
    "source_url": "https://www.metalcity.gr/2026/11/2026.html",
    "added": "2026-12-04",
-   "checked": "2026-12-07",
+   "checked": "2026-12-10",
    "status": "open"
   },
   {
@@ -1087,7 +1087,7 @@
    "source": "Myth of Rock",
    "source_url": "https://mythofrock.gr/heavy-psych-sounds-fest-athens-day-1-arch-club-rox-music-hall-athens-greece-03-04-2026/",
    "added": "2026-12-04",
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "status": "open"
   },
   {
@@ -1151,7 +1151,7 @@
    "source": "olympiobima.gr",
    "source_url": "https://olympiobima.gr/megali-rok-synavlia-ston-kapniko-stathmo-katerinis/",
    "added": "2026-12-07",
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "status": "open"
   },
   {
@@ -1168,6 +1168,22 @@
    "source_url": "https://www.tripolis.gr/enimerosi/ekdiloseis/11th-tripolis-rock-festival",
    "added": "2026-12-07",
    "checked": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "id": "theatro-kipou-thessaloniki",
+   "name": "Theatro Kipou (Garden Theatre)",
+   "city": "Thessaloniki",
+   "address": "Germanou N., 546 21",
+   "type": "openair",
+   "note": "Municipal open-air garden theatre in the city centre that hosts summer concerts, including Greek stoner rock and punk bills.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "setlist.fm (Nightstalker, 25 Sep 2026)",
+   "source_url": "https://www.setlist.fm/setlists/nightstalker-23d6305b.html",
+   "added": "2026-12-10",
+   "checked": "2026-12-10",
    "status": "open"
   }
  ]

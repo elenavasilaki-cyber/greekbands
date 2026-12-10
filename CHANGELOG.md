@@ -86,3 +86,4 @@
 - 2026-12-09: checked 75, new bands 0, removed 0, added links 42
 - 2026-12-09: Venue scan: 0 new venues, 5 updated, 0 closed
 - 2026-12-10: checked 76, new bands 0, removed 0, added links 59
+- 2026-12-10: Venue scan: 1 new venues (Theatro Kipou (Garden Theatre) (Thessaloniki)), 1 updated, 0 closed
