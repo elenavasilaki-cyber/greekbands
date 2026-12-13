@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -271,7 +271,7 @@
    "source": "Concerts-Metal; MyRockShows",
    "source_url": "https://feverup.com/en/athina-ellada/venue/arch-club-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-11-27",
+   "checked": "2026-12-13",
    "status": "open"
   },
   {
@@ -591,7 +591,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/26hn-nightfall-live-larissa-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-13",
    "status": "open"
   },
   {
@@ -607,7 +607,7 @@
    "source": "rocking.gr",
    "source_url": "https://www.jambase.com/venue/skyland-live-music-venue",
    "added": "2026-11-26",
-   "checked": "2026-12-09",
+   "checked": "2026-12-13",
    "status": "open"
   },
   {
@@ -618,12 +618,12 @@
    "type": "club",
    "note": "Volos stop for heavy rock, stoner and psych tours.",
    "url": "",
-   "phone": "",
+   "phone": "+30 2421 076042",
    "email": "",
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/venue/cafe_santan",
    "added": "2026-11-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-13",
    "status": "open"
   },
   {
@@ -735,7 +735,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-09",
+   "checked": "2026-12-13",
    "status": "open"
   },
   {
@@ -751,7 +751,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/venue/brooklyn-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-06",
+   "checked": "2026-12-13",
    "status": "open"
   },
   {
@@ -831,7 +831,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-10",
+   "checked": "2026-12-13",
    "status": "open"
   },
   {
@@ -991,7 +991,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/february2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-10",
+   "checked": "2026-12-13",
    "status": "open"
   },
   {
@@ -1087,7 +1087,7 @@
    "source": "Myth of Rock",
    "source_url": "https://mythofrock.gr/heavy-psych-sounds-fest-athens-day-1-arch-club-rox-music-hall-athens-greece-03-04-2026/",
    "added": "2026-12-04",
-   "checked": "2026-12-10",
+   "checked": "2026-12-13",
    "status": "open"
   },
   {
@@ -1114,12 +1114,12 @@
    "type": "club",
    "note": "Small Ladadika bar with a stage that hosts stoner, grunge and alternative rock bands.",
    "url": "",
-   "phone": "",
+   "phone": "+30 2310 544304",
    "email": "",
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/december-2025-agenda/",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-13",
    "status": "open"
   },
   {
