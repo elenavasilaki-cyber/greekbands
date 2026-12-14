@@ -45293,6 +45293,32 @@
    "added": "2026-11-25",
    "rym": "",
    "lfm": ""
+  },
+  {
+   "id": "nomos",
+   "name": "Nomos",
+   "native": "",
+   "genre": "Modern Metal",
+   "family": "Core & Alternative",
+   "scene": "metal",
+   "city": "",
+   "city_verified": false,
+   "ma": "",
+   "web": "https://nomos.band",
+   "bc": "",
+   "sp": "https://open.spotify.com/artist/4QRaADbVeWtZezpDxRSI7g",
+   "fb": "",
+   "yt": "https://www.youtube.com/nomosband",
+   "ig": "https://www.instagram.com/nomosband",
+   "dc": "",
+   "dc_links_read": false,
+   "som": "",
+   "sources": "Added by Elena",
+   "notes": "Updated by Elena 2026-12-14: added with links; Modern Metal (metalcore, alternative, heavy/thrash, atmospheric and gothic elements)",
+   "checked": "2026-12-14",
+   "added": "2026-12-14",
+   "rym": "",
+   "lfm": ""
   }
  ]
 }
