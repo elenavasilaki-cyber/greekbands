@@ -90,3 +90,4 @@
 - 2026-12-13: checked 89, new bands 0, removed 0, added links 35
 - 2026-12-13: Venue scan: 0 new venues, 2 updated, 0 closed
 - 2026-12-14: checked 69, new bands 0, removed 0, added links 45
+- 2026-12-14: Venue scan: 1 new venues (Underathens Association (Athens)), 3 updated, 0 closed
