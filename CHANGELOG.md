@@ -93,3 +93,4 @@
 - 2026-12-14: Venue scan: 1 new venues (Underathens Association (Athens)), 3 updated, 0 closed
 - 2026-12-14: added Nomos with links from Elena (website, Spotify, Instagram, YouTube)
 - 2026-12-15: checked 57, new bands 0, removed 0, added links 39
+- 2026-12-15: Venue scan: 6 new venues (Rock n Rolling Stone (Heraklion); aux : club (Athens); 101 Rock Bar (Kozani); Fabrica Stage (Drama); The Jam - Enallaktiko Kafeneio (Edessa); Misirlou Live Stage (Xanthi)), 0 updated, 0 closed, new cities: Kozani, Drama, Edessa, Xanthi

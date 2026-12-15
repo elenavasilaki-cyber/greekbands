@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -126,6 +126,30 @@
    "lng": 22.3794,
    "lbl": "r",
    "region": "Peloponnese & West"
+  },
+  "Kozani": {
+   "lat": 40.3007,
+   "lng": 21.7887,
+   "lbl": "l",
+   "region": "Macedonia"
+  },
+  "Drama": {
+   "lat": 41.15,
+   "lng": 24.1467,
+   "lbl": "a",
+   "region": "Macedonia"
+  },
+  "Edessa": {
+   "lat": 40.8017,
+   "lng": 22.0447,
+   "lbl": "l",
+   "region": "Macedonia"
+  },
+  "Xanthi": {
+   "lat": 41.1349,
+   "lng": 24.888,
+   "lbl": "r",
+   "region": "Thrace"
   }
  },
  "venues": [
@@ -190,7 +214,7 @@
    "source": "Bandsintown; Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/fuzz-live-music-club",
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "status": "open"
   },
   {
@@ -271,7 +295,7 @@
    "source": "Concerts-Metal; MyRockShows",
    "source_url": "https://feverup.com/en/athina-ellada/venue/arch-club-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-13",
+   "checked": "2026-12-15",
    "status": "open"
   },
   {
@@ -319,7 +343,7 @@
    "source": "Venue details",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-15",
    "status": "open"
   },
   {
@@ -479,7 +503,7 @@
    "source": "Bandsintown",
    "source_url": "https://www.thessalonikiguide.gr/?p=6744",
    "added": "2026-11-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-15",
    "status": "open"
   },
   {
@@ -607,7 +631,7 @@
    "source": "rocking.gr",
    "source_url": "https://www.jambase.com/venue/skyland-live-music-venue",
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "status": "open"
   },
   {
@@ -735,7 +759,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "status": "open"
   },
   {
@@ -751,7 +775,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/venue/brooklyn-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "status": "open"
   },
   {
@@ -1200,6 +1224,102 @@
    "source_url": "https://www.metalcity.gr/2026/12/blog-post_488.html",
    "added": "2026-12-14",
    "checked": "2026-12-14",
+   "status": "open"
+  },
+  {
+   "id": "rock-n-rolling-stone-heraklion",
+   "name": "Rock n Rolling Stone",
+   "city": "Heraklion",
+   "address": "Agiostefaniton 19, 722 01",
+   "type": "club",
+   "note": "Rock bar with live Greek rock and classic rock nights, such as a Pavlos Sidiropoulos tribute.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Mood (musicofourdesire) events",
+   "source_url": "https://events.musicofourdesire.com/event/tunu-aphieroma-sto-sideropoulo-ena-bradu-me-ton-paulo-sideropoulo-36-khronia-meta-live-heraklion-greece",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "status": "open"
+  },
+  {
+   "id": "aux-club-athens",
+   "name": "aux : club",
+   "city": "Athens",
+   "address": "Agiou Orous 15, 104 47",
+   "type": "club",
+   "note": "Club with a live stage that books indie, post-punk and punk bands alongside club nights.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Mood (musicofourdesire) events",
+   "source_url": "https://events.musicofourdesire.com/event/fvbo-cowboy-hunters-concert-athens-greece",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "status": "open"
+  },
+  {
+   "id": "101-rock-bar-kozani",
+   "name": "101 Rock Bar",
+   "city": "Kozani",
+   "address": "Kozani",
+   "type": "club",
+   "note": "Rock bar that hosts touring heavy metal bands on their northern Greece dates.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "rocking.gr agenda",
+   "source_url": "https://www.rocking.gr/agenda/2026/5",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "status": "open"
+  },
+  {
+   "id": "fabrica-stage-drama",
+   "name": "Fabrica Stage",
+   "city": "Drama",
+   "address": "Drama",
+   "type": "club",
+   "note": "Live stage hosting Greek rock artists on tour.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "rocking.gr agenda",
+   "source_url": "https://www.rocking.gr/agenda/2026/10",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "status": "open"
+  },
+  {
+   "id": "the-jam-enallaktiko-kafeneio-edessa",
+   "name": "The Jam - Enallaktiko Kafeneio",
+   "city": "Edessa",
+   "address": "Edessa",
+   "type": "club",
+   "note": "Alternative café with a small stage for Greek rock gigs.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "rocking.gr agenda",
+   "source_url": "https://www.rocking.gr/agenda/2026/10",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
+   "status": "open"
+  },
+  {
+   "id": "misirlou-live-stage-xanthi",
+   "name": "Misirlou Live Stage",
+   "city": "Xanthi",
+   "address": "Xanthi",
+   "type": "club",
+   "note": "Live stage hosting touring Greek rock bands.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "rocking.gr agenda",
+   "source_url": "https://www.rocking.gr/agenda/2026/2",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
    "status": "open"
   }
  ]
