@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -214,7 +214,7 @@
    "source": "Bandsintown; Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/fuzz-live-music-club",
    "added": "2026-11-26",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -263,7 +263,7 @@
    "source": "Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/gazarte",
    "added": "2026-11-26",
-   "checked": "2026-12-02",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -295,7 +295,7 @@
    "source": "Concerts-Metal; MyRockShows",
    "source_url": "https://feverup.com/en/athina-ellada/venue/arch-club-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -343,7 +343,7 @@
    "source": "Venue details",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -455,7 +455,7 @@
    "source": "Concerts-Metal; Bandsintown",
    "source_url": "https://www.songkick.com/venues/118993-eightball-club",
    "added": "2026-11-26",
-   "checked": "2026-11-29",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -487,7 +487,7 @@
    "source": "Bandsintown",
    "source_url": "https://www.songkick.com/venues/32948-principal-club-theater",
    "added": "2026-11-26",
-   "checked": "2026-11-27",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -503,7 +503,7 @@
    "source": "Bandsintown",
    "source_url": "https://www.thessalonikiguide.gr/?p=6744",
    "added": "2026-11-26",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -514,12 +514,12 @@
    "type": "club",
    "note": "Industrial-space venue hosting rock and alternative concerts.",
    "url": "",
-   "phone": "",
+   "phone": "+30 231 053 3533",
    "email": "",
    "source": "Songkick",
-   "source_url": "",
+   "source_url": "https://events.musicofourdesire.com/venue/block_33",
    "added": "2026-11-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -567,7 +567,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-10",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -583,7 +583,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -727,7 +727,7 @@
    "source": "rocking.gr",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -759,7 +759,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -775,7 +775,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/venue/brooklyn-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -855,7 +855,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -882,12 +882,12 @@
    "type": "club",
    "note": "Converted mill complex hosting touring alternative, gothic/post-punk and avant-garde metal acts such as Twin Tribes and Igorrr.",
    "url": "",
-   "phone": "",
+   "phone": "+30 231 051 0081",
    "email": "",
    "source": "Songkick",
    "source_url": "https://labs.songkick.com/venues/44769-mylos",
    "added": "2026-11-29",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -967,7 +967,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -1015,7 +1015,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/february2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -1063,7 +1063,7 @@
    "source": "rocking.gr agenda; Metal City December 2026 programme",
    "source_url": "https://www.metalcity.gr/2026/11/2026.html",
    "added": "2026-12-04",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -1111,7 +1111,7 @@
    "source": "Myth of Rock",
    "source_url": "https://mythofrock.gr/heavy-psych-sounds-fest-athens-day-1-arch-club-rox-music-hall-athens-greece-03-04-2026/",
    "added": "2026-12-04",
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -1175,7 +1175,7 @@
    "source": "olympiobima.gr",
    "source_url": "https://olympiobima.gr/megali-rok-synavlia-ston-kapniko-stathmo-katerinis/",
    "added": "2026-12-07",
-   "checked": "2026-12-10",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -1239,7 +1239,7 @@
    "source": "Mood (musicofourdesire) events",
    "source_url": "https://events.musicofourdesire.com/event/tunu-aphieroma-sto-sideropoulo-ena-bradu-me-ton-paulo-sideropoulo-36-khronia-meta-live-heraklion-greece",
    "added": "2026-12-15",
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "status": "open"
   },
   {
@@ -1320,6 +1320,70 @@
    "source_url": "https://www.rocking.gr/agenda/2026/2",
    "added": "2026-12-15",
    "checked": "2026-12-15",
+   "status": "open"
+  },
+  {
+   "id": "fabrika-yfanet-thessaloniki",
+   "name": "Fabrika Yfanet (Φάμπρικα ΥΦΑΝΕΤ)",
+   "city": "Thessaloniki",
+   "address": "Thessaloniki 546 39",
+   "type": "club",
+   "note": "Squatted former textile factory with an underground concert hall hosting DIY crust, hardcore punk and metal-crust gigs.",
+   "url": "https://yfanet.espivblogs.net",
+   "phone": "",
+   "email": "",
+   "source": "Mood (musicofourdesire) events",
+   "source_url": "https://events.musicofourdesire.com/event/hhjy-diy-crustmas-live-live-thessaloniki-greece",
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "id": "k-vox-bar-athens",
+   "name": "K*VOX bar",
+   "city": "Athens",
+   "address": "Themistokleous & Arachovis",
+   "type": "club",
+   "note": "Bar hosting solidarity gigs by local underground punk and Greek rock acts.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Mood (musicofourdesire) events",
+   "source_url": "https://events.musicofourdesire.com/event/pj0n-sunaulia-alleleggues-live-athens-greece",
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "id": "ypoga-k94-athens",
+   "name": "Ypoga K94",
+   "city": "Athens",
+   "address": "Athens",
+   "type": "club",
+   "note": "DIY basement space hosting local underground punk and hardcore gigs.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Mood (musicofourdesire) events",
+   "source_url": "https://events.musicofourdesire.com/event/kzq4-diy-punk-live-live-athens-greece",
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "id": "idryma-2-14-athens",
+   "name": "Idryma 2.14 (Ίδρυμα 2.14)",
+   "city": "Athens",
+   "address": "Athens",
+   "type": "club",
+   "note": "DIY space hosting crust, d-beat and hardcore punk gigs.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Mood (musicofourdesire) events",
+   "source_url": "https://events.musicofourdesire.com/event/es28-apnoia-paroxusmos-live-athens-greece",
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
    "status": "open"
   }
  ]
