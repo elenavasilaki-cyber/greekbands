@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -214,7 +214,7 @@
    "source": "Bandsintown; Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/fuzz-live-music-club",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -295,7 +295,7 @@
    "source": "Concerts-Metal; MyRockShows",
    "source_url": "https://feverup.com/en/athina-ellada/venue/arch-club-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -599,7 +599,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -679,7 +679,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/7qm3-vapors-of-morphine-live-trikala-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-07",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -791,7 +791,7 @@
    "source": "Festival pages",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -1015,7 +1015,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/february2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -1111,7 +1111,7 @@
    "source": "Myth of Rock",
    "source_url": "https://mythofrock.gr/heavy-psych-sounds-fest-athens-day-1-arch-club-rox-music-hall-athens-greece-03-04-2026/",
    "added": "2026-12-04",
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -1159,7 +1159,7 @@
    "source": "rockoverdose.gr",
    "source_url": "https://rockoverdose.gr/i-giorti-gia-ton-pavlo-sidiropoulo-greek-december-tour/",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -1271,7 +1271,7 @@
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda/2026/5",
    "added": "2026-12-15",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -1287,7 +1287,7 @@
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda/2026/10",
    "added": "2026-12-15",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -1319,7 +1319,7 @@
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda/2026/2",
    "added": "2026-12-15",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "status": "open"
   },
   {
@@ -1384,6 +1384,22 @@
    "source_url": "https://events.musicofourdesire.com/event/es28-apnoia-paroxusmos-live-athens-greece",
    "added": "2026-12-16",
    "checked": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "id": "markopoulo-complex-athens",
+   "name": "Markopoulo Complex",
+   "city": "Athens",
+   "address": "Ippodromou, Markopoulo Mesogeas (former Olympic Equestrian Centre), East Attica",
+   "type": "openair",
+   "note": "New Release Athens festival site from 2027 with an indoor stage and a large tent stage; Release Athens 2027 rock/metal dates (Judas Priest, Hypocrisy) are listed there.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "concerts.hypebot.com; en.protothema.gr",
+   "source_url": "https://concerts.hypebot.com/cities/metal/pallini-greece",
+   "added": "2026-12-17",
+   "checked": "2026-12-17",
    "status": "open"
   }
  ]
