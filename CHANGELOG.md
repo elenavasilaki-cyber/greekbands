@@ -98,3 +98,4 @@
 - 2026-12-16: Venue scan: 4 new venues (Fabrika Yfanet (Φάμπρικα ΥΦΑΝΕΤ) (Thessaloniki); K*VOX bar (Athens); Ypoga K94 (Athens); Idryma 2.14 (Ίδρυμα 2.14) (Athens)), 2 updated, 0 closed
 - 2026-12-17: checked 48, new bands 0, removed 0, added links 23
 - 2026-12-17: Venue scan: 1 new venues (Markopoulo Complex (Athens)), 0 updated, 0 closed
+- 2026-12-18: checked 60, new bands 0, removed 0, added links 43
