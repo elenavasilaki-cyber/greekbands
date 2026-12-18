@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -295,7 +295,7 @@
    "source": "Concerts-Metal; MyRockShows",
    "source_url": "https://feverup.com/en/athina-ellada/venue/arch-club-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -375,23 +375,23 @@
    "source": "Songkick",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
    "id": "theatro-vrachon-melina-merkouri-athens",
    "name": "Theatro Vrachon Melina Merkouri",
    "city": "Athens",
-   "address": "Vyronas",
+   "address": "Theatro Vrachon, Vyronas, 162 32",
    "type": "openair",
    "note": "Open-air rock theatre used for summer concerts.",
    "url": "",
-   "phone": "",
+   "phone": "+30 210 760 9340",
    "email": "",
    "source": "Songkick",
-   "source_url": "",
+   "source_url": "https://www.thisisathens.org/arts-entertainment/theatro-melina-merkouri",
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -567,7 +567,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -615,7 +615,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/26hn-nightfall-live-larissa-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-13",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -631,7 +631,7 @@
    "source": "rocking.gr",
    "source_url": "https://www.jambase.com/venue/skyland-live-music-venue",
    "added": "2026-11-26",
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -647,7 +647,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/venue/cafe_santan",
    "added": "2026-11-26",
-   "checked": "2026-12-13",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -743,7 +743,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://mykerkyra.com/en/event/hainedes-live/",
    "added": "2026-11-26",
-   "checked": "2026-11-30",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -855,7 +855,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -951,7 +951,7 @@
    "source": "Songkick venue page",
    "source_url": "https://songkick.com/venues/480621-telekom-center",
    "added": "2026-12-02",
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -967,7 +967,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-16",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -983,7 +983,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-14",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -1047,7 +1047,7 @@
    "source": "Nightstalker tour dates",
    "source_url": "https://nightstalkerband.com/tour-dates/",
    "added": "2026-12-03",
-   "checked": "2026-12-10",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -1063,7 +1063,7 @@
    "source": "rocking.gr agenda; Metal City December 2026 programme",
    "source_url": "https://www.metalcity.gr/2026/11/2026.html",
    "added": "2026-12-04",
-   "checked": "2026-12-16",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -1143,7 +1143,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/december-2025-agenda/",
    "added": "2026-12-06",
-   "checked": "2026-12-13",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
@@ -1175,7 +1175,7 @@
    "source": "olympiobima.gr",
    "source_url": "https://olympiobima.gr/megali-rok-synavlia-ston-kapniko-stathmo-katerinis/",
    "added": "2026-12-07",
-   "checked": "2026-12-16",
+   "checked": "2026-12-18",
    "status": "open"
   },
   {
