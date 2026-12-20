@@ -102,3 +102,4 @@
 - 2026-12-18: Venue scan: 0 new venues, 1 updated, 0 closed
 - 2026-12-19: checked 75, new bands 0, removed 0, added links 53
 - 2026-12-19: added Facebook for Dodsferd from Elena
+- 2026-12-20: checked 90, new bands 0, removed 0, added links 63
