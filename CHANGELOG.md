@@ -103,3 +103,4 @@
 - 2026-12-19: checked 75, new bands 0, removed 0, added links 53
 - 2026-12-19: added Facebook for Dodsferd from Elena
 - 2026-12-20: checked 90, new bands 0, removed 0, added links 63
+- 2026-12-20: Venue scan: 2 new venues (Architektoniki Live (Athens); Open Cultural & Sports Center N. Sarmanis (Golden R. Festival) (Volos)), 4 updated, 0 closed
