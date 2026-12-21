@@ -106,3 +106,4 @@
 - 2026-12-20: Venue scan: 2 new venues (Architektoniki Live (Athens); Open Cultural & Sports Center N. Sarmanis (Golden R. Festival) (Volos)), 4 updated, 0 closed
 - 2026-12-20: added Spotify, Facebook, Instagram and YouTube for Simplefast from Elena
 - 2026-12-21: checked 53, new bands 0, removed 0, added links 24
+- 2026-12-21: Venue scan: 3 new venues (OXTO (ΟΧΤΩ) (Komotini); Castle of Mytilene Theatre (Mytilene); Odeon of Herodes Atticus (Herodeion) (Athens)), 2 updated, 0 closed, new cities: Komotini, Mytilene

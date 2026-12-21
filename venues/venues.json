@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -150,6 +150,18 @@
    "lng": 24.888,
    "lbl": "r",
    "region": "Thrace"
+  },
+  "Komotini": {
+   "lat": 41.1224,
+   "lng": 25.4066,
+   "lbl": "b",
+   "region": "Thrace"
+  },
+  "Mytilene": {
+   "lat": 39.1067,
+   "lng": 26.5547,
+   "lbl": "r",
+   "region": "Aegean Islands"
   }
  },
  "venues": [
@@ -398,16 +410,16 @@
    "id": "plateia-nerou-athens",
    "name": "Plateia Nerou",
    "city": "Athens",
-   "address": "Faliro coastal zone, Palaio Faliro",
+   "address": "Syngrou Ave & Posidonos Ave, Delta Faliro (Olympic Pole Faliro)",
    "type": "openair",
    "note": "Seafront festival grounds; home of Release Athens.",
    "url": "",
    "phone": "",
    "email": "",
    "source": "Festival pages",
-   "source_url": "",
+   "source_url": "https://www.releaseathens.gr/en/?p=6599",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -423,7 +435,7 @@
    "source": "Festival pages",
    "source_url": "https://dolphin-hellas.gr/terravibe-thematic-park",
    "added": "2026-11-26",
-   "checked": "2026-12-10",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -535,7 +547,7 @@
    "source": "Songkick",
    "source_url": "https://www.musicofourdesire.com/el/blog/moni-lazariston-odigos/",
    "added": "2026-11-26",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -546,12 +558,12 @@
    "type": "openair",
    "note": "Open-air theatre for larger summer shows.",
    "url": "",
-   "phone": "",
+   "phone": "+30 231 520 0200",
    "email": "",
    "source": "Songkick",
-   "source_url": "",
+   "source_url": "https://events.musicofourdesire.com/el/venue/theatro_gis",
    "added": "2026-11-26",
-   "checked": "2026-12-04",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -663,7 +675,7 @@
    "source": "Festival pages",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-11-26",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -839,7 +851,7 @@
    "source": "Festival pages",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-09",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -935,7 +947,7 @@
    "source": "Mood Events (musicofourdesire.com)",
    "source_url": "https://events.musicofourdesire.com/event/zj6o-1000mods-salos-insomnia-concert-kalamata-greece",
    "added": "2026-12-01",
-   "checked": "2026-12-01",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -967,7 +979,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -1063,7 +1075,7 @@
    "source": "rocking.gr agenda; Metal City December 2026 programme",
    "source_url": "https://www.metalcity.gr/2026/11/2026.html",
    "added": "2026-12-04",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -1207,7 +1219,7 @@
    "source": "setlist.fm (Nightstalker, 25 Sep 2026)",
    "source_url": "https://www.setlist.fm/setlists/nightstalker-23d6305b.html",
    "added": "2026-12-10",
-   "checked": "2026-12-10",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -1287,7 +1299,7 @@
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda/2026/10",
    "added": "2026-12-15",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "status": "open"
   },
   {
@@ -1432,6 +1444,54 @@
    "source_url": "https://gigora.live/events/coroner-coroner-golden-r-festival-2026-07-03",
    "added": "2026-12-20",
    "checked": "2026-12-20",
+   "status": "open"
+  },
+  {
+   "id": "oxto-komotini",
+   "name": "OXTO (ΟΧΤΩ)",
+   "city": "Komotini",
+   "address": "Leoforos Vasileos Pavlou",
+   "type": "club",
+   "note": "Komotini live stage that hosted the Greek rock band Mora sti Fotia's 40-year anniversary show in December 2026.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Oazis event listing",
+   "source_url": "https://oazis.app/en/event/40-live-2026-12-18",
+   "added": "2026-12-21",
+   "checked": "2026-12-21",
+   "status": "open"
+  },
+  {
+   "id": "castle-of-mytilene-theatre-mytilene",
+   "name": "Castle of Mytilene Theatre",
+   "city": "Mytilene",
+   "address": "Castle of Mytilene",
+   "type": "openair",
+   "note": "Open-air theatre in the castle that hosts the summer Aeolian Rock Storm festival with Greek rock and metal bands.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "stonisi.gr",
+   "source_url": "https://www.stonisi.gr/post/117275/oi-lygkes-eferan-ksana-th-rock-kataigida-sth-mytilhnh",
+   "added": "2026-12-21",
+   "checked": "2026-12-21",
+   "status": "open"
+  },
+  {
+   "id": "odeon-of-herodes-atticus-athens",
+   "name": "Odeon of Herodes Atticus (Herodeion)",
+   "city": "Athens",
+   "address": "Dionysiou Areopagitou, 105 55",
+   "type": "openair",
+   "note": "Ancient open-air theatre below the Acropolis whose Athens Festival programme has included industrial and art-rock acts such as Einstürzende Neubauten.",
+   "url": "",
+   "phone": "+30 210 928 2900",
+   "email": "",
+   "source": "rocking.gr live reports",
+   "source_url": "https://www.rocking.gr/editors/AntonisAntoniadis/94/live?page=1",
+   "added": "2026-12-21",
+   "checked": "2026-12-21",
    "status": "open"
   }
  ]
