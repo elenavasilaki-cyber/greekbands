@@ -108,3 +108,4 @@
 - 2026-12-21: checked 53, new bands 0, removed 0, added links 24
 - 2026-12-21: Venue scan: 3 new venues (OXTO (ΟΧΤΩ) (Komotini); Castle of Mytilene Theatre (Mytilene); Odeon of Herodes Atticus (Herodeion) (Athens)), 2 updated, 0 closed, new cities: Komotini, Mytilene
 - 2026-12-22: checked 33, new bands 0, removed 0, added links 20
+- 2026-12-22: Venue scan: 1 new venues (The Host (Thessaloniki)), 1 updated, 0 closed

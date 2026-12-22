@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -595,7 +595,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -739,7 +739,7 @@
    "source": "rocking.gr",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -771,7 +771,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -787,7 +787,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/venue/brooklyn-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -915,7 +915,7 @@
    "source": "Songkick; metalwar.gr",
    "source_url": "https://tickets.songkick.com/venues/4606947-soul",
    "added": "2026-11-29",
-   "checked": "2026-12-07",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -1006,12 +1006,12 @@
    "type": "club",
    "note": "Serres live stage that hosts touring rock bands such as Deaf Radio, Dirty Sound Magnet and Mora sti Fotia.",
    "url": "",
-   "phone": "",
+   "phone": "+30 2321 401849",
    "email": "",
    "source": "Songkick",
    "source_url": "https://songkick.com/venues/3272224-aigli",
    "added": "2026-12-03",
-   "checked": "2026-12-14",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -1027,7 +1027,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/february2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-17",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -1123,7 +1123,7 @@
    "source": "Myth of Rock",
    "source_url": "https://mythofrock.gr/heavy-psych-sounds-fest-athens-day-1-arch-club-rox-music-hall-athens-greece-03-04-2026/",
    "added": "2026-12-04",
-   "checked": "2026-12-17",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -1267,7 +1267,7 @@
    "source": "Mood (musicofourdesire) events",
    "source_url": "https://events.musicofourdesire.com/event/fvbo-cowboy-hunters-concert-athens-greece",
    "added": "2026-12-15",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -1283,7 +1283,7 @@
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda/2026/5",
    "added": "2026-12-15",
-   "checked": "2026-12-17",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -1315,7 +1315,7 @@
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda/2026/10",
    "added": "2026-12-15",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -1331,7 +1331,7 @@
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda/2026/2",
    "added": "2026-12-15",
-   "checked": "2026-12-17",
+   "checked": "2026-12-22",
    "status": "open"
   },
   {
@@ -1492,6 +1492,22 @@
    "source_url": "https://www.rocking.gr/editors/AntonisAntoniadis/94/live?page=1",
    "added": "2026-12-21",
    "checked": "2026-12-21",
+   "status": "open"
+  },
+  {
+   "id": "the-host-thessaloniki",
+   "name": "The Host",
+   "city": "Thessaloniki",
+   "address": "Loudia 1, Ladadika, 546 25",
+   "type": "club",
+   "note": "Small club hosting post-punk, darkwave and psych/garage rock gigs alongside club nights.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Songkick Thessaloniki; Mood Events",
+   "source_url": "https://songkick.com/metro-areas/28999-greece-thessaloniki",
+   "added": "2026-12-22",
+   "checked": "2026-12-22",
    "status": "open"
   }
  ]
