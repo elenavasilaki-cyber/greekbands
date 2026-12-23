@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -403,7 +403,7 @@
    "source": "Songkick",
    "source_url": "https://www.thisisathens.org/arts-entertainment/theatro-melina-merkouri",
    "added": "2026-11-26",
-   "checked": "2026-12-20",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -579,7 +579,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-18",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -611,7 +611,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-17",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -659,7 +659,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/venue/cafe_santan",
    "added": "2026-11-26",
-   "checked": "2026-12-18",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -771,7 +771,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -787,7 +787,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/venue/brooklyn-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -867,7 +867,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-18",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -893,13 +893,13 @@
    "address": "Andreou Georgiou 56, 546 27",
    "type": "club",
    "note": "Converted mill complex hosting touring alternative, gothic/post-punk and avant-garde metal acts such as Twin Tribes and Igorrr.",
-   "url": "",
+   "url": "https://www.mylos.gr",
    "phone": "+30 231 051 0081",
    "email": "",
    "source": "Songkick",
    "source_url": "https://labs.songkick.com/venues/44769-mylos",
    "added": "2026-11-29",
-   "checked": "2026-12-16",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -963,7 +963,7 @@
    "source": "Songkick venue page",
    "source_url": "https://songkick.com/venues/480621-telekom-center",
    "added": "2026-12-02",
-   "checked": "2026-12-20",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -995,7 +995,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-18",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -1059,7 +1059,7 @@
    "source": "Nightstalker tour dates",
    "source_url": "https://nightstalkerband.com/tour-dates/",
    "added": "2026-12-03",
-   "checked": "2026-12-18",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -1123,7 +1123,7 @@
    "source": "Myth of Rock",
    "source_url": "https://mythofrock.gr/heavy-psych-sounds-fest-athens-day-1-arch-club-rox-music-hall-athens-greece-03-04-2026/",
    "added": "2026-12-04",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -1251,7 +1251,7 @@
    "source": "Mood (musicofourdesire) events",
    "source_url": "https://events.musicofourdesire.com/event/tunu-aphieroma-sto-sideropoulo-ena-bradu-me-ton-paulo-sideropoulo-36-khronia-meta-live-heraklion-greece",
    "added": "2026-12-15",
-   "checked": "2026-12-20",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -1379,7 +1379,7 @@
    "source": "Mood (musicofourdesire) events",
    "source_url": "https://events.musicofourdesire.com/event/kzq4-diy-punk-live-live-athens-greece",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -1395,7 +1395,7 @@
    "source": "Mood (musicofourdesire) events",
    "source_url": "https://events.musicofourdesire.com/event/es28-apnoia-paroxusmos-live-athens-greece",
    "added": "2026-12-16",
-   "checked": "2026-12-16",
+   "checked": "2026-12-23",
    "status": "open"
   },
   {
@@ -1508,6 +1508,22 @@
    "source_url": "https://songkick.com/metro-areas/28999-greece-thessaloniki",
    "added": "2026-12-22",
    "checked": "2026-12-22",
+   "status": "open"
+  },
+  {
+   "id": "petras-theatre-athens",
+   "name": "Petras Theatre (Θέατρο Πέτρας)",
+   "city": "Athens",
+   "address": "Anatolikis Romilias 1, Petroupoli, 132 31",
+   "type": "openair",
+   "note": "Open-air quarry theatre in Petroupoli whose summer festivals have included Greek metal and rock acts such as Nightstalker.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "Mood events (Petras Beer Fest 2026)",
+   "source_url": "https://events.musicofourdesire.com/event/9tre-petras-beer-fest-2026-festival-athens-greece",
+   "added": "2026-12-23",
+   "checked": "2026-12-23",
    "status": "open"
   }
  ]
