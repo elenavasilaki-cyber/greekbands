@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -226,7 +226,7 @@
    "source": "Bandsintown; Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/fuzz-live-music-club",
    "added": "2026-11-26",
-   "checked": "2026-12-20",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -258,7 +258,7 @@
    "source": "Shazam; Bandsintown",
    "source_url": "https://www.thisisathens.org/activity/piraeus-club-academy",
    "added": "2026-11-26",
-   "checked": "2026-12-06",
+   "checked": "2026-12-28",
    "status": "closed",
    "closed_source": "https://www.athensvoice.gr/life/life-in-athens/685442/ekleise-o-synayliakos-horos-piraeus-117-academy/"
   },
@@ -355,7 +355,7 @@
    "source": "Venue details",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -515,7 +515,7 @@
    "source": "Bandsintown",
    "source_url": "https://www.thessalonikiguide.gr/?p=6744",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -531,7 +531,7 @@
    "source": "Songkick",
    "source_url": "https://events.musicofourdesire.com/venue/block_33",
    "added": "2026-11-26",
-   "checked": "2026-12-16",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -627,7 +627,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/26hn-nightfall-live-larissa-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -643,7 +643,7 @@
    "source": "rocking.gr",
    "source_url": "https://www.jambase.com/venue/skyland-live-music-venue",
    "added": "2026-11-26",
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -771,7 +771,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-23",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -1091,7 +1091,7 @@
    "source": "Metal City December 2026 programme",
    "source_url": "https://www.metalcity.gr/2026/11/2026.html",
    "added": "2026-12-04",
-   "checked": "2026-12-14",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -1171,7 +1171,7 @@
    "source": "rockoverdose.gr",
    "source_url": "https://rockoverdose.gr/i-giorti-gia-ton-pavlo-sidiropoulo-greek-december-tour/",
    "added": "2026-12-06",
-   "checked": "2026-12-17",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -1187,7 +1187,7 @@
    "source": "olympiobima.gr",
    "source_url": "https://olympiobima.gr/megali-rok-synavlia-ston-kapniko-stathmo-katerinis/",
    "added": "2026-12-07",
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -1251,7 +1251,7 @@
    "source": "Mood (musicofourdesire) events",
    "source_url": "https://events.musicofourdesire.com/event/tunu-aphieroma-sto-sideropoulo-ena-bradu-me-ton-paulo-sideropoulo-36-khronia-meta-live-heraklion-greece",
    "added": "2026-12-15",
-   "checked": "2026-12-23",
+   "checked": "2026-12-28",
    "status": "open"
   },
   {
@@ -1524,6 +1524,22 @@
    "source_url": "https://events.musicofourdesire.com/event/9tre-petras-beer-fest-2026-festival-athens-greece",
    "added": "2026-12-23",
    "checked": "2026-12-23",
+   "status": "open"
+  },
+  {
+   "id": "holywood-stage-athens",
+   "name": "HolyWood Stage",
+   "city": "Athens",
+   "address": "Leof. Vouliagmenis 289, Agios Dimitrios, 172 36",
+   "type": "club",
+   "note": "Live stage in Agios Dimitrios hosting Greek rock bands and classic-rock tribute nights.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "metalcity.gr weekly gig guide",
+   "source_url": "https://www.metalcity.gr/2026/11/blog-post_645.html",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
    "status": "open"
   }
  ]
