@@ -113,3 +113,4 @@
 - 2026-12-23: Venue scan: 1 new venues (Petras Theatre (Θέατρο Πέτρας) (Athens)), 1 updated, 0 closed
 - 2026-12-28: checked 67, new bands 0, removed 0, added links 42
 - 2026-12-28: Venue scan: 1 new venues (HolyWood Stage (Athens)), 0 updated, 0 closed
+- 2026-12-29: checked 88, new bands 0, removed 0, added links 47
