@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -220,13 +220,13 @@
    "address": "Pireos 209 & Patriarchou Ioakim 1, Tavros, 177 78",
    "type": "club",
    "note": "Major stop for international rock, metal and alternative tours.",
-   "url": "",
+   "url": "https://www.fuzzclub.gr/",
    "phone": "+30 210 345 0817",
-   "email": "",
+   "email": "info@fuzzclub.gr",
    "source": "Bandsintown; Songkick",
    "source_url": "https://www.thisisathens.org/nightlife/fuzz-live-music-club",
    "added": "2026-11-26",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
@@ -258,7 +258,7 @@
    "source": "Shazam; Bandsintown",
    "source_url": "https://www.thisisathens.org/activity/piraeus-club-academy",
    "added": "2026-11-26",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "status": "closed",
    "closed_source": "https://www.athensvoice.gr/life/life-in-athens/685442/ekleise-o-synayliakos-horos-piraeus-117-academy/"
   },
@@ -307,7 +307,7 @@
    "source": "Concerts-Metal; MyRockShows",
    "source_url": "https://feverup.com/en/athina-ellada/venue/arch-club-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-20",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
@@ -355,7 +355,7 @@
    "source": "Venue details",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
@@ -403,7 +403,7 @@
    "source": "Songkick",
    "source_url": "https://www.thisisathens.org/arts-entertainment/theatro-melina-merkouri",
    "added": "2026-11-26",
-   "checked": "2026-12-23",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
@@ -531,7 +531,7 @@
    "source": "Songkick",
    "source_url": "https://events.musicofourdesire.com/venue/block_33",
    "added": "2026-11-26",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
@@ -627,7 +627,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/26hn-nightfall-live-larissa-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
@@ -739,7 +739,7 @@
    "source": "rocking.gr",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-22",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
@@ -1075,7 +1075,7 @@
    "source": "rocking.gr agenda; Metal City December 2026 programme",
    "source_url": "https://www.metalcity.gr/2026/11/2026.html",
    "added": "2026-12-04",
-   "checked": "2026-12-21",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
@@ -1283,7 +1283,7 @@
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda/2026/5",
    "added": "2026-12-15",
-   "checked": "2026-12-22",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
@@ -1299,7 +1299,7 @@
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda/2026/10",
    "added": "2026-12-15",
-   "checked": "2026-12-21",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
@@ -1331,7 +1331,7 @@
    "source": "rocking.gr agenda",
    "source_url": "https://www.rocking.gr/agenda/2026/2",
    "added": "2026-12-15",
-   "checked": "2026-12-22",
+   "checked": "2026-12-29",
    "status": "open"
   },
   {
