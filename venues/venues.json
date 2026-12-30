@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -160,6 +160,12 @@
   "Mytilene": {
    "lat": 39.1067,
    "lng": 26.5547,
+   "lbl": "r",
+   "region": "Aegean Islands"
+  },
+  "Rhodes": {
+   "lat": 36.4349,
+   "lng": 28.2176,
    "lbl": "r",
    "region": "Aegean Islands"
   }
@@ -595,7 +601,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-22",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -627,7 +633,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/26hn-nightfall-live-larissa-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -771,7 +777,7 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/event/dpnn-anorimoi-teratogenese-live-live-patras-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -787,23 +793,23 @@
    "source": "Rock Overdose tour dates",
    "source_url": "https://events.musicofourdesire.com/venue/brooklyn-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
    "id": "theatro-anatolikis-tafrou-chania",
    "name": "Theatro Anatolikis Tafrou",
    "city": "Chania",
-   "address": "East Moat, Old Town",
+   "address": "East Moat, Kyprou & Nikiforou Foka, 731 32",
    "type": "openair",
    "note": "Open-air theatre in the Venetian moat; home of Chania Rock Festival.",
    "url": "",
    "phone": "",
    "email": "",
    "source": "Festival pages",
-   "source_url": "",
+   "source_url": "https://events.musicofourdesire.com/event/8ida-chania-rock-festival-2026-festival-chania-greece",
    "added": "2026-11-26",
-   "checked": "2026-12-17",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -867,7 +873,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -979,7 +985,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -995,7 +1001,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/march-2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -1027,7 +1033,7 @@
    "source": "rockoverdose.gr agenda",
    "source_url": "https://rockoverdose.gr/february2026-agenda/",
    "added": "2026-12-03",
-   "checked": "2026-12-22",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -1123,7 +1129,7 @@
    "source": "Myth of Rock",
    "source_url": "https://mythofrock.gr/heavy-psych-sounds-fest-athens-day-1-arch-club-rox-music-hall-athens-greece-03-04-2026/",
    "added": "2026-12-04",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -1379,7 +1385,7 @@
    "source": "Mood (musicofourdesire) events",
    "source_url": "https://events.musicofourdesire.com/event/kzq4-diy-punk-live-live-athens-greece",
    "added": "2026-12-16",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -1395,7 +1401,7 @@
    "source": "Mood (musicofourdesire) events",
    "source_url": "https://events.musicofourdesire.com/event/es28-apnoia-paroxusmos-live-athens-greece",
    "added": "2026-12-16",
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "status": "open"
   },
   {
@@ -1540,6 +1546,38 @@
    "source_url": "https://www.metalcity.gr/2026/11/blog-post_645.html",
    "added": "2026-12-28",
    "checked": "2026-12-28",
+   "status": "open"
+  },
+  {
+   "id": "double-deuce-live-stage-rhodes",
+   "name": "Double Deuce Live Stage",
+   "city": "Rhodes",
+   "address": "Athinodorou, Faliraki, 851 00",
+   "type": "club",
+   "note": "Live music bar in Faliraki with live rock most nights, including Greek rock sets by house band Izzy Dizzy.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "musicofourdesire.com (Rhodes events)",
+   "source_url": "https://events.musicofourdesire.com/events/rhodes",
+   "added": "2026-12-30",
+   "checked": "2026-12-30",
+   "status": "open"
+  },
+  {
+   "id": "nikos-kazantzakis-garden-theatre-heraklion",
+   "name": "Nikos Kazantzakis Garden Theatre",
+   "city": "Heraklion",
+   "address": "Georgiou Georgiadou 1, 713 05",
+   "type": "openair",
+   "note": "Municipal open-air garden theatre that hosts summer concerts, including Greek rock bands such as Pyx Lax.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "musicofourdesire.com",
+   "source_url": "https://events.musicofourdesire.com/event/y62d-pux-lax-concert-heraklion-greece",
+   "added": "2026-12-30",
+   "checked": "2026-12-30",
    "status": "open"
   }
  ]
