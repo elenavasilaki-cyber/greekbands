@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "cities": {
   "Athens": {
    "lat": 37.9838,
@@ -168,6 +168,12 @@
    "lng": 28.2176,
    "lbl": "r",
    "region": "Aegean Islands"
+  },
+  "Ptolemaida": {
+   "lat": 40.5133,
+   "lng": 21.6789,
+   "lbl": "a",
+   "region": "Macedonia"
   }
  },
  "venues": [
@@ -313,7 +319,7 @@
    "source": "Concerts-Metal; MyRockShows",
    "source_url": "https://feverup.com/en/athina-ellada/venue/arch-club-live-stage",
    "added": "2026-11-26",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -361,7 +367,7 @@
    "source": "Venue details",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -409,7 +415,7 @@
    "source": "Songkick",
    "source_url": "https://www.thisisathens.org/arts-entertainment/theatro-melina-merkouri",
    "added": "2026-11-26",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -441,7 +447,7 @@
    "source": "Festival pages",
    "source_url": "https://dolphin-hellas.gr/terravibe-thematic-park",
    "added": "2026-11-26",
-   "checked": "2026-12-21",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -585,7 +591,7 @@
    "source": "Local listings",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-23",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -617,7 +623,7 @@
    "source": "Horns Up Festival",
    "source_url": "",
    "added": "2026-11-26",
-   "checked": "2026-12-23",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -649,7 +655,7 @@
    "source": "rocking.gr",
    "source_url": "https://www.jambase.com/venue/skyland-live-music-venue",
    "added": "2026-11-26",
-   "checked": "2026-12-28",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -969,7 +975,7 @@
    "source": "Songkick venue page",
    "source_url": "https://songkick.com/venues/480621-telekom-center",
    "added": "2026-12-02",
-   "checked": "2026-12-23",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -1065,7 +1071,7 @@
    "source": "Nightstalker tour dates",
    "source_url": "https://nightstalkerband.com/tour-dates/",
    "added": "2026-12-03",
-   "checked": "2026-12-23",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -1193,7 +1199,7 @@
    "source": "olympiobima.gr",
    "source_url": "https://olympiobima.gr/megali-rok-synavlia-ston-kapniko-stathmo-katerinis/",
    "added": "2026-12-07",
-   "checked": "2026-12-28",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -1225,7 +1231,7 @@
    "source": "setlist.fm (Nightstalker, 25 Sep 2026)",
    "source_url": "https://www.setlist.fm/setlists/nightstalker-23d6305b.html",
    "added": "2026-12-10",
-   "checked": "2026-12-21",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -1257,7 +1263,7 @@
    "source": "Mood (musicofourdesire) events",
    "source_url": "https://events.musicofourdesire.com/event/tunu-aphieroma-sto-sideropoulo-ena-bradu-me-ton-paulo-sideropoulo-36-khronia-meta-live-heraklion-greece",
    "added": "2026-12-15",
-   "checked": "2026-12-28",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -1273,7 +1279,7 @@
    "source": "Mood (musicofourdesire) events",
    "source_url": "https://events.musicofourdesire.com/event/fvbo-cowboy-hunters-concert-athens-greece",
    "added": "2026-12-15",
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -1513,7 +1519,7 @@
    "source": "Songkick Thessaloniki; Mood Events",
    "source_url": "https://songkick.com/metro-areas/28999-greece-thessaloniki",
    "added": "2026-12-22",
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -1529,7 +1535,7 @@
    "source": "Mood events (Petras Beer Fest 2026)",
    "source_url": "https://events.musicofourdesire.com/event/9tre-petras-beer-fest-2026-festival-athens-greece",
    "added": "2026-12-23",
-   "checked": "2026-12-23",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -1545,7 +1551,7 @@
    "source": "metalcity.gr weekly gig guide",
    "source_url": "https://www.metalcity.gr/2026/11/blog-post_645.html",
    "added": "2026-12-28",
-   "checked": "2026-12-28",
+   "checked": "2026-12-31",
    "status": "open"
   },
   {
@@ -1578,6 +1584,22 @@
    "source_url": "https://events.musicofourdesire.com/event/y62d-pux-lax-concert-heraklion-greece",
    "added": "2026-12-30",
    "checked": "2026-12-30",
+   "status": "open"
+  },
+  {
+   "id": "club-plateia-ptolemaida",
+   "name": "Club Plateia (Πλατεία)",
+   "city": "Ptolemaida",
+   "address": "Asvestopetra, Ptolemaida",
+   "type": "club",
+   "note": "Local club in the village of Asvestopetra hosting Greek underground black and extreme metal nights.",
+   "url": "",
+   "phone": "",
+   "email": "",
+   "source": "metalcity.gr",
+   "source_url": "https://www.metalcity.gr/2026/12/metal-2027.html",
+   "added": "2026-12-31",
+   "checked": "2026-12-31",
    "status": "open"
   }
  ]
