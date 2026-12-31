@@ -117,3 +117,4 @@
 - 2026-12-29: Venue scan: 0 new venues, 1 updated, 0 closed
 - 2026-12-30: checked 81, new bands 0, removed 0, added links 45
 - 2026-12-30: Venue scan: 2 new venues (Double Deuce Live Stage (Rhodes); Nikos Kazantzakis Garden Theatre (Heraklion)), 1 updated, 0 closed, new cities: Rhodes
+- 2026-12-31: checked 49, new bands 0, removed 0, added links 30
