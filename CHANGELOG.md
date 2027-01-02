@@ -120,3 +120,4 @@
 - 2026-12-31: checked 49, new bands 0, removed 0, added links 30
 - 2026-12-31: Venue scan: 1 new venues (Club Plateia (Πλατεία) (Ptolemaida)), 0 updated, 0 closed, new cities: Ptolemaida
 - 2027-01-01: checked 76, new bands 0, removed 0, added links 36
+- 2027-01-02: checked 18, new bands 0, removed 0, added links 8
